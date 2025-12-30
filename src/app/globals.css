@@ -1,0 +1,82 @@
+/* Base styling */
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-900 font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-gray-800;
+  }
+
+  p {
+    @apply text-gray-700;
+  }
+
+  a {
+    @apply text-blue-600 hover:text-blue-700;
+  }
+}
+
+/* Components (buttons, forms, containers) */
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700;
+  }
+
+  input, textarea, select {
+    @apply border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  button {
+    @apply bg-blue-600 text-white rounded px-4 py-2 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+}
+
+/* Utilities (animation, spacing, layout) */
+@layer utilities {
+  .container {
+    @apply mx-auto px-4;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .fade-in {
+    @apply transition-opacity duration-500 ease-in-out;
+    opacity: 0;
+  }
+
+  .fade-in-active {
+    opacity: 1;
+  }
+
+  .slide-in {
+    @apply transition-transform duration-500 ease-in-out;
+    transform: translateX(-100%);
+  }
+
+  .slide-in-active {
+    transform: translateX(0);
+  }
+
+  .shadow {
+    @apply shadow-lg;
+  }
+
+  .shadow-sm {
+    @apply shadow-sm;
+  }
+
+  .shadow-md {
+    @apply shadow-md;
+  }
+
+  .shadow-lg {
+    @apply shadow-lg;
+  }
+}
